@@ -6,4 +6,6 @@
 
 * >npm start
 
+* >npm start sequelize
+
 * >http://localhost:3000/
